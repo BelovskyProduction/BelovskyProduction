@@ -16,3 +16,10 @@
     Other:
         MAX_RETRIES - number of conception generate retries
         RETRY_DELAY_MINUTES - delay between generation tries
+#### Setup:
+1. Install Python 3.10
+2. Install MongoDb 7.0.14 or higher
+3. Install dependencies from requirements.txt
+4. Create .env file and set required environment variables
+5. Run bot
+```python main.py```
